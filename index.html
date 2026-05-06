@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIAN STORE - TOTAL MENU LENGKAP</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <style>
+        :root { --primary: #007bff; --bg: #0d0d0d; --card: #1a1a1a; --text: #e0e0e0; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); padding: 10px; margin: 0; }
+        .container { max-width: 550px; margin: auto; background: var(--card); padding: 20px; border-radius: 20px; border: 1px solid #333; box-shadow: 0 10px 40px rgba(0,0,0,0.7); }
+        .tab-menu { display: flex; gap: 8px; margin: 15px 0; overflow-x: auto; padding-bottom: 10px; scrollbar-width: none; }
+        .tab-btn { flex: 0 0 auto; padding: 10px 18px; border: none; border-radius: 12px; cursor: pointer; background: #262626; color: white; font-size: 11px; font-weight: bold; text-transform: uppercase; transition: 0.3s; }
+        .tab-btn.active { background: var(--primary); box-shadow: 0 0 15px rgba(0,123,255,0.4); }
+        label { display: block; text-align: left; margin: 15px 0 5px; font-size: 12px; color: #888; font-weight: bold; }
+        input, select { width: 100%; padding: 14px; border-radius: 10px; border: 1px solid #333; background: #262626; color: white; box-sizing: border-box; font-size: 14px; outline: none; }
+        .btn-beli { width: 100%; padding: 16px; margin-top: 25px; border-radius: 12px; border: none; background: #28a745; color: white; font-size: 16px; font-weight: bold; cursor: pointer; transition: 0.2s; box-shadow: 0 4px 15px rgba(40,167,69,0.3); }
+        .btn-beli:hover { background: #218838; transform: translateY(-2px); }
+        .product-group { display: none; animation: fadeIn 0.3s; }
+        .product-group.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2 style="color: var(--primary); margin: 0; letter-spacing: 1px;">FIAN STORE</h2>
+    <p style="color: #666; font-size: 11px; margin-bottom: 20px;">Panel Top Up Terlengkap (Update 11 Screenshot)</p>
+    
+    <div class="tab-menu">
+        <button class="tab-btn active" onclick="switchTab('ff')">FREE FIRE</button>
+        <button class="tab-btn" onclick="switchTab('ml')">MLBB</button>
+        <button class="tab-btn" onclick="switchTab('domino')">DOMINO</button>
+        <button class="tab-btn" onclick="switchTab('pubg')">PUBG</button>
+        <button class="tab-btn" onclick="switchTab('pulsa')">PULSA</button>
+        <button class="tab-btn" onclick="switchTab('ewallet')">E-WALLET</button>
+    </div>
+
+    <label>ID PEMAIN / NOMOR TUJUAN:</label>
+    <input type="text" id="target" placeholder="Masukkan ID Game atau Nomor HP" required>
+
+    <label>PILIH PRODUK:</label>
+    
+    <div id="ff" class="product-group active">
+        <select class="service-select">
+            <option value="">-- PILIH NOMINAL FF --</option>
+            <option value="FF5-S13">5 Diamonds</option>
+            <option value="FF10-S13">10 Diamonds</option>
+            <option value="FF12-S13">12 Diamonds</option>
+            <option value="FF15-S13">15 Diamonds</option>
+            <option value="FF20-S13">20 Diamonds</option>
+            <option value="FF50-S13">50 Diamonds</option>
+            <option value="FF70-S13">70 Diamonds</option>
+            <option value="FF100-S13">100 Diamonds</option>
+            <option value="FF140-S13">140 Diamonds</option>
+            <option value="FF355-S13">355 Diamonds</option>
+            <option value="FF720-S13">720 Diamonds</option>
+            <option value="FF1440-S13">1440 Diamonds</option>
+            <option value="FF2000-S13">2000 Diamonds</option>
+            <option value="FFLUP-S13">Level Up Pass</option>
+            <option value="FFMML-S13">Weekly Membership Lite</option>
+            <option value="FFMM-S13">Weekly Membership</option>
+            <option value="FFMB-S13">Monthly Membership</option>
+        </select>
+    </div>
+
+    <div id="ml" class="product-group">
+        <select class="service-select">
+            <option value="">-- PILIH NOMINAL ML --</option>
+            <option value="ML5-S13">5 Diamonds (4+1)</option>
+            <option value="ML12-S13">12 Diamonds (11+1)</option>
+            <option value="ML28-S13">28 Diamonds (25+3)</option>
+            <option value="ML42-S13">42 Diamonds (38+4)</option>
+            <option value="ML86-S13">86 Diamonds (78+8)</option>
+            <option value="ML172-S13">172 Diamonds (156+16)</option>
+            <option value="ML257-S13">257 Diamonds (234+23)</option>
+            <option value="ML344-S13">344 Diamonds (312+32)</option>
+            <option value="ML429-S13">429 Diamonds (390+39)</option>
+            <option value="ML706-S13">706 Diamonds (625+81)</option>
+            <option value="MLWTP-S13">Weekly Diamond Pass</option>
+            <option value="MLt-S13">Twilight Pass</option>
+        </select>
+    </div>
+
+    <div id="domino" class="product-group">
+        <select class="service-select">
+            <option value="">-- PILIH KOIN DOMINO --</option>
+            <option value="HD30-S13">30M Koin Emas D</option>
+            <option value="HD60-S13">60M Koin Emas D</option>
+            <option value="HD200-S13">200M Koin Emas D</option>
+            <option value="HD400-S13">400M Koin Emas D</option>
+            <option value="HD2000-S13">2B Koin Emas D</option>
+        </select>
+    </div>
+
+    <div id="pubg" class="product-group">
+        <select class="service-select">
+            <option value="">-- PILIH UC PUBG --</option>
+            <option value="PUBG30-S13">30+2 UC</option>
+            <option value="PUBG60-S13">60+3 UC</option>
+            <option value="PUBG325-S13">325 UC</option>
+            <option value="PUBG660-S13">660 UC</option>
+            <option value="PUBG1800-S13">1800 UC</option>
+        </select>
+    </div>
+
+    <div id="pulsa" class="product-group">
+        <select class="service-select">
+            <option value="">-- PILIH PULSA --</option>
+            <optgroup label="Telkomsel">
+                <option value="T5-S13">Telkomsel 5.000</option>
+                <option value="T10-S13">Telkomsel 10.000</option>
+                <option value="T20-S13">Telkomsel 20.000</option>
+                <option value="T50-S13">Telkomsel 50.000</option>
+                <option value="T100-S13">Telkomsel 100.000</option>
+            </optgroup>
+            <optgroup label="Indosat">
+                <option value="I5-S13">Indosat 5.000</option>
+                <option value="I10-S13">Indosat 10.000</option>
+                <option value="I25-S13">Indosat 25.000</option>
+            </optgroup>
+            <optgroup label="XL / AXIS">
+                <option value="X5-S13">XL 5.000</option>
+                <option value="X10-S13">XL 10.000</option>
+                <option value="AX5-S13">Axis 5.000</option>
+                <option value="AX10-S13">Axis 10.000</option>
+            </optgroup>
+        </select>
+    </div>
+
+    <div id="ewallet" class="product-group">
+        <select class="service-select">
+            <option value="">-- PILIH SALDO --</option>
+            <option value="DANA10-S13">DANA 10.000</option>
+            <option value="DANA20-S13">DANA 20.000</option>
+            <option value="DANA50-S13">DANA 50.000</option>
+            <option value="DANA100-S13">DANA 100.000</option>
+            <option value="GOPAY10-S13">GOPAY 10.000</option>
+            <option value="GOPAY20-S13">GOPAY 20.000</option>
+            <option value="OVO10-S13">OVO 10.000</option>
+            <option value="OVO20-S13">OVO 20.000</option>
+            <option value="SPAY10-S13">SHOPEEPAY 10.000</option>
+            <option value="SPAY20-S13">SHOPEEPAY 20.000</option>
+            <option value="LA10-S13">LINKAJA 10.000</option>
+        </select>
+    </div>
+
+    <button class="btn-beli" onclick="prosesOrder()" id="btnBeli">BELI SEKARANG</button>
+    <p style="font-size: 10px; color: #444; margin-top: 15px;">FIAN STORE V3.0 FULL VERSION</p>
+</div>
+
+<script>
+    // GANTI LINK CLOUDFLARE TERBARU SETIAP RESTART TERMUX!
+    const URL_SERVER = "https://pete-wins-nam-jesus.trycloudflare.com";
+
+    function switchTab(groupId) {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        event.target.classList.add('active');
+        document.querySelectorAll('.product-group').forEach(g => g.classList.remove('active'));
+        document.getElementById(groupId).classList.add('active');
+    }
+
+    async function prosesOrder() {
+        const target = document.getElementById('target').value;
+        const activeGroup = document.querySelector('.product-group.active');
+        const service = activeGroup.querySelector('.service-select').value;
+        const btn = document.getElementById('btnBeli');
+
+        if (!target || !service) {
+            return Swal.fire("Waduh!", "Pilih produk dan isi tujuan dulu Bos!", "warning");
+        }
+
+        btn.disabled = true;
+        btn.innerText = "MENGIRIM...";
+
+        try {
+            const response = await fetch(`${URL_SERVER}/order`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ service, target })
+            });
+
+            const hasil = await response.json();
+            if (hasil.status) {
+                Swal.fire("Berhasil!", "Pesanan Bos sudah masuk antrian supplier!", "success");
+            } else {
+                Swal.fire("Gagal!", "Pesan: " + hasil.message, "error");
+            }
+        } catch (error) {
+            Swal.fire("Error!", "Termux Off atau Cloudflare Mati!", "error");
+        } finally {
+            btn.disabled = false;
+            btn.innerText = "BELI SEKARANG";
+        }
+    }
+</script>
+</body>
+  </html>
+              
